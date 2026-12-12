@@ -1,0 +1,22 @@
+# Output files (encrypted and decrypted data) - keep only the empty folder
+data/*
+!data/.keep
+
+# Keys and key stores: never commit these
+*.mat
+*.key
+*.pem
+
+# MATLAB / Octave temporary files
+*.asv
+*.m~
+*.autosave
+octave-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Submission files
+*.zip
+*.mp4
