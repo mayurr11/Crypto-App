@@ -1,4 +1,19 @@
 function otpMenu(dataDir)
-% One-Time Pad - to be added in a later step
-    fprintf('\nOne-Time Pad is not added yet.\n');
+% Submenu for the one-time pad
+    mode = askMode('One-Time Pad');
+    if isempty(mode)
+        return;
+    end
+
+    [data, name] = loadForMode(mode);
+
+    if strcmp(mode, 'encrypt')
+        key = randomBytes(numel(data));     % new pad every time
+        writeBytes(fullfile(dataDir, [name '.otpkey']), key);
+    else
+        key = getFile('Pad key file path: ');
+    end
+
+    result = oneTimePad(data, key, mode);
+    saveResult(dataDir, name, result, mode, 'otp');
 end
