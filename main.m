@@ -1,5 +1,9 @@
+% CST4136 Assessment 2 | Mayurkumar Chauhan | M01135340
 % Secure File Storage System - main menu
-% Mayurkumar Chauhan - M01135340
+% Module:     CST4136 Cybersecurity & Cloud Systems
+% Assessment: 2 - Cryptography & Cloud-Based Security Portfolio
+% Faculty:    Science and Technology
+% Student:    Mayurkumar Chauhan (M01135340)
 % Run this file. It only shows the menu; each algorithm has its own folder.
 
 clc;
@@ -18,7 +22,9 @@ rng('shuffle');                        % new random sequence each run
 
 while true
     fprintf('\n==========================================\n');
-    fprintf('   SECURE FILE STORAGE SYSTEM\n');
+    fprintf('   CST4136 Cybersecurity & Cloud Systems\n');
+    fprintf('   Assessment: Menu Driven Cryptographic App\n');
+    fprintf('   Mayurkumar Chauhan - M01135340\n');
     fprintf('==========================================\n');
     fprintf('  1. Classical ciphers (Caesar / One-Time Pad)\n');
     fprintf('  2. Stream cipher\n');
