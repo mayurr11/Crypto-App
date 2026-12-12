@@ -66,7 +66,9 @@ while true
             case '8'
                 kmsMenu(dataDir);
             case '0'
-                fprintf('Goodbye.\n');
+                fprintf('\nThank you for using me.\n');
+                fprintf('Your output files are saved in the data folder.\n');
+                fprintf('Developed by Mayurkumar Chauhan - M01135340\n\n');
                 break;
             otherwise
                 fprintf('Invalid choice.\n');
