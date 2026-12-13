@@ -1,9 +1,7 @@
 % CST4136 Assessment 2 | Mayurkumar Chauhan | M01135340
-% Secure File Storage System - main menu
+% Cryptographic App - main menu
 % Module:     CST4136 Cybersecurity & Cloud Systems
-% Assessment: 2 - Cryptography & Cloud-Based Security Portfolio
-% Faculty:    Science and Technology
-% Student:    Mayurkumar Chauhan (M01135340)
+% Assessment: Menu Driven Cryptographic App
 
 clc;
 clear;
