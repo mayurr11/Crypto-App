@@ -4,7 +4,6 @@
 % Assessment: 2 - Cryptography & Cloud-Based Security Portfolio
 % Faculty:    Science and Technology
 % Student:    Mayurkumar Chauhan (M01135340)
-% Run this file. It only shows the menu; each algorithm has its own folder.
 
 clc;
 clear;

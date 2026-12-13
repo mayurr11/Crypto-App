@@ -1,5 +1,5 @@
 # Output files (encrypted and decrypted data) - keep only the empty folder
-data/*
+# data/*
 !data/.keep
 
 # Keys and key stores: never commit these
